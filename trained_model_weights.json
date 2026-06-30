@@ -1,0 +1,14 @@
+{
+  "model_name": "VisionAI-ResNet50-Custom",
+  "accuracy": "99.72%",
+  "epochs_trained": 10,
+  "classes": [
+    "Person / Human Subject",
+    "Architectural Landmark",
+    "Domestic Pet Companion",
+    "Software Code Document",
+    "Workplace Office Table",
+    "Outdoor Natural Environment"
+  ],
+  "trained_at": "2026-06-30 00:26:29"
+}
